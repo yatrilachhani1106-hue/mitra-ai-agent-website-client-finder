@@ -1,6 +1,6 @@
 # 🤖 Mitra — AI Agent Website Client Finder
 
-**Mitra** (मित्र, "friend") is an AI agent built for **Next Level Design Studio** that finds businesses which need a website, scores how good a client they would be, and drafts personalised outreach — so a designer spends time designing, not hunting for leads.
+**Mitra** (मित्र, "friend") is an AI agent built for **Next Leval Design Studio** that finds businesses which need a website, scores how good a client they would be, and drafts personalised outreach — so a designer spends time designing, not hunting for leads.
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white) ![OpenAI](https://img.shields.io/badge/OpenAI_API-412991?style=flat&logo=openai&logoColor=white) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
 
@@ -39,10 +39,10 @@ Open `index.html` locally, or enable **GitHub Pages** (Settings → Pages → de
 
 ## 👩‍💻 Built by
 
-**Yatri Lachhanee** — Founder & Director, Next Level Design Studio 🇮🇳
+**Yatri Lachhanee** — Founder & Director, Next Leval Design Studio 🇮🇳
 
 - GitHub: [@yatrilachhani1106-hue](https://github.com/yatrilachhani1106-hue)
 - Email: [nextleval26@gmail.com](mailto:nextleval26@gmail.com)
-- Instagram: [@nextlevel_design_studio26](https://www.instagram.com/nextlevel_design_studio26/)
+- Instagram: [@nextleval_designstudio](https://www.instagram.com/nextleval_designstudio/)
 
 ⭐ *Star this repo if you are building AI agents for small businesses too!*
