@@ -22,6 +22,7 @@
 | `sample_leads.csv` | Example input so you can try it instantly |
 | `requirements.txt` | Python dependencies |
 | `.env.example` | Template for your API key (never commit a real key) |
+| `android/` | Mitra Android app — offline lead scoring + WhatsApp drafts (see `android/README.md`) |
 
 ## 🚀 Quick start
 
@@ -35,7 +36,7 @@ Without an API key Mitra still scores leads and uses a friendly built-in templat
 
 ## 🌐 Website
 
-Open `index.html` locally, or enable **GitHub Pages** (Settings → Pages → deploy from `main`) to publish the Mitra landing page.
+The Mitra landing page is live on **GitHub Pages**: https://yatrilachhani1106-hue.github.io/mitra-ai-agent-website-client-finder/ (source: `index.html`, deployed from `main`).
 
 ## 👩‍💻 Built by
 
